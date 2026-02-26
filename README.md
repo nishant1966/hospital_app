@@ -1,61 +1,70 @@
-# 🏥 Hospital App
+# Getting Started with Create React App
 
-A Java Spring Boot application for doctor management and appointment booking.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## 📋 Overview
+## Available Scripts
 
-Hospital App is a full-stack web application that allows patients to book appointments and enables hospital staff to manage doctors and schedules efficiently.
+In the project directory, you can run:
 
-## 🛠️ Tech Stack
+### `npm start`
 
-- **Backend:** Java, Spring Boot, Maven
-- **Frontend:** HTML/CSS/JavaScript (hospitalappFrontend)
-- **Build Tool:** Maven (Maven Wrapper included)
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-## 🚀 Getting Started
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-### Prerequisites
+### `npm test`
 
-- Java 17 or higher
-- Maven 3.6+
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### Installation
+### `npm run build`
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/me-aayush/Hospital-APP.git
-   cd Hospital-APP
-   ```
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-2. **Build the project**
-   ```bash
-   ./mvnw clean install
-   ```
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-3. **Run the application**
-   ```bash
-   ./mvnw spring-boot:run
-   ```
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-4. The app will start at `http://localhost:8080`
+### `npm run eject`
 
-## 📁 Project Structure
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-```
-Hospital-APP/
-├── src/                        # Backend source code
-│   └── main/
-│       ├── java/               # Java source files
-│       └── resources/          # Application properties
-├── hospitalappFrontend/        # Frontend files
-├── .mvn/wrapper/               # Maven wrapper
-├── pom.xml                     # Maven dependencies
-└── mvnw / mvnw.cmd             # Maven wrapper scripts
-```
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-## ✨ Features
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-- Doctor management (add, update, view doctors)
-- Appointment booking for patients
-- View and manage appointments
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
+## Learn More
+
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+
+To learn React, check out the [React documentation](https://reactjs.org/).
+
+### Code Splitting
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+
+### Analyzing the Bundle Size
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+### Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
